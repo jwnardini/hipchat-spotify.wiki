@@ -8,4 +8,4 @@ To stop: Either click the stop button at the top left of the editor, or quit the
 Run the command: `osascript /Applications/hipchat-spotify.applescript`  
 **NOTE:** The terminal window must remain open in order for the script to run.  
 
-To stop: `Command+C` or close the terminal window
+To stop: `CTRL+C` or close the terminal window
