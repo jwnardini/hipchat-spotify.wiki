@@ -8,4 +8,6 @@
 ## Getting the room ID  
 1. From your web browser, select **Rooms** in the navigation  
 2. Search for the **Spotify** room and click on the room name once you've found it  
-3. Copy **APP ID** into hipchat-spotify.applescript and replace **HIPCHAT_ROOM_ID**
+3. Copy **APP ID** into hipchat-spotify.applescript and replace **HIPCHAT_ROOM_ID**  
+
+Once this information has been added, save your file.
